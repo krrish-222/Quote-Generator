@@ -1,0 +1,105 @@
+*{
+    margin:0%;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(117, 191, 255);
+    color: black;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#container{
+    min-width: 400px;
+    width: 35vw;
+    padding: 25px;
+    border-radius: 8px;
+    background-color: white;
+
+}
+h1{
+    width: 100%;
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 22px;
+    position: relative;
+}
+h1:after{
+    
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    content: "";
+    height: 3px;
+    transform: translateX(-50%);
+    width: 60px;
+    background-color: rgb(41, 112, 246);
+    border-radius: 1.5px;
+
+}
+h2{
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 17px;
+    font-weight: 500;
+}
+#authordiv{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: flex-end;
+}
+h3{
+    width: fit-content;
+    position: relative;
+    font-size: 11px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+h3::before{
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 1px;
+    border-radius: 1px;
+    background-color: rgb(41, 112, 246);
+    left: -16px;
+    bottom: 50%;
+    transform: translateY(-50%)
+}
+#buttondiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+button{
+    border: 1px solid rgb(0, 76, 227);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:4px;
+    width: 80px;
+    height: 30px;
+    font-size: 9px;
+    font-weight: 600;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all .3s ease;
+    padding: 5px 10px;
+}
+button:hover{
+    filter: brightness(0.8);
+}
+#newquote{
+    background-color:  rgb(41, 112, 246);
+    color: white;
+}
+svg{
+    height: 15px;
+    fill: rgb(41, 112, 246);;
+}
